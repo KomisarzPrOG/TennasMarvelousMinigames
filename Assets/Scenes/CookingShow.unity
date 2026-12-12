@@ -499,6 +499,7 @@ GameObject:
   - component: {fileID: 1603426177}
   - component: {fileID: 1603426180}
   - component: {fileID: 1603426179}
+  - component: {fileID: 1603426181}
   m_Layer: 6
   m_Name: Player
   m_TagString: Untagged
@@ -515,7 +516,7 @@ Transform:
   m_GameObject: {fileID: 1603426175}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.2052, z: 0}
+  m_LocalPosition: {x: 0, y: -0.23, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -649,6 +650,25 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1603426181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1603426175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c611ec81eae146749956a4a6600e8193, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  moveSpeed: 1
+  minX: -0.68
+  maxX: 0.69
+  leftInput: 1401000061000000
+  rightInput: 1301000064000000
+  jumpInput: 300100002f01000078000000
+  throwInput: 0f0100007a000000
 --- !u!1 &1617864954
 GameObject:
   m_ObjectHideFlags: 0
@@ -784,7 +804,7 @@ Transform:
   m_GameObject: {fileID: 2147110122}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.12117483, y: -0.024864908, z: -9.896378}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
